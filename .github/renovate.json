@@ -3,6 +3,11 @@
 	"extends": ["github>ijsKoud/ijsKoud:renovate-config"],
   "packageRules": [
 		{
+			"description": "Match pnpm's minimum release age, so update PRs can be installed",
+			"matchDatasources": ["npm"],
+			"minimumReleaseAge": "2 days"
+		},
+		{
 			"description": "typescript-eslint does not support TypeScript >= 6.1 yet",
 			"matchPackageNames": ["typescript"],
 			"allowedVersions": "<6.1"
