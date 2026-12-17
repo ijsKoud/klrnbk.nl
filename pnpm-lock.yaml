@@ -189,7 +189,7 @@ importers:
         specifier: ^5.0.3
         version: 5.0.3
       '@hookform/resolvers':
-        specifier: ^7.0.19
+        specifier: ^7.0.20
         version: 7.0.20(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@icons-pack/react-simple-icons':
         specifier: ^13.16.0
